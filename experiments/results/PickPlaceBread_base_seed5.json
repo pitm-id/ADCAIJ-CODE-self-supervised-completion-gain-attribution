@@ -1,0 +1,82 @@
+{
+  "method": "base",
+  "task": "PickPlaceBread",
+  "seed": 5,
+  "demo_success_rate": 0.8,
+  "wall_time_sec": 70.78,
+  "curve": [
+    {
+      "episode": 0,
+      "env_steps": 1538,
+      "success_rate": 0.56,
+      "fail_counts": {
+        "hard_collision": 0,
+        "jamming": 4,
+        "object_drop": 4,
+        "pose_tilt_error": 0,
+        "timeout": 3
+      }
+    },
+    {
+      "episode": 12,
+      "env_steps": 1538,
+      "success_rate": 0.56,
+      "fail_counts": {
+        "hard_collision": 0,
+        "jamming": 4,
+        "object_drop": 4,
+        "pose_tilt_error": 0,
+        "timeout": 3
+      }
+    },
+    {
+      "episode": 24,
+      "env_steps": 1538,
+      "success_rate": 0.56,
+      "fail_counts": {
+        "hard_collision": 0,
+        "jamming": 4,
+        "object_drop": 4,
+        "pose_tilt_error": 0,
+        "timeout": 3
+      }
+    },
+    {
+      "episode": 36,
+      "env_steps": 1538,
+      "success_rate": 0.56,
+      "fail_counts": {
+        "hard_collision": 0,
+        "jamming": 4,
+        "object_drop": 4,
+        "pose_tilt_error": 0,
+        "timeout": 3
+      }
+    },
+    {
+      "episode": 48,
+      "env_steps": 1538,
+      "success_rate": 0.56,
+      "fail_counts": {
+        "hard_collision": 0,
+        "jamming": 4,
+        "object_drop": 4,
+        "pose_tilt_error": 0,
+        "timeout": 3
+      }
+    },
+    {
+      "episode": 60,
+      "env_steps": 1538,
+      "success_rate": 0.56,
+      "fail_counts": {
+        "hard_collision": 0,
+        "jamming": 4,
+        "object_drop": 4,
+        "pose_tilt_error": 0,
+        "timeout": 3
+      }
+    }
+  ],
+  "diagnostic": {}
+}

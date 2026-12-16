@@ -1,0 +1,8 @@
+torch>=2.5
+numpy>=1.26
+scipy>=1.13
+matplotlib>=3.9
+mujoco==3.2.7
+robosuite==1.5.1
+pytest>=8.0
+

@@ -1,0 +1,122 @@
+{
+  "method": "autogain",
+  "task": "PickPlaceCan",
+  "seed": 6,
+  "demo_success_rate": 0.8666666666666667,
+  "wall_time_sec": 291.07,
+  "curve": [
+    {
+      "episode": 0,
+      "env_steps": 1910,
+      "success_rate": 0.6,
+      "fail_counts": {
+        "hard_collision": 2,
+        "jamming": 4,
+        "object_drop": 1,
+        "pose_tilt_error": 4,
+        "timeout": 5
+      }
+    },
+    {
+      "episode": 12,
+      "env_steps": 3434,
+      "success_rate": 0.68,
+      "fail_counts": {
+        "hard_collision": 1,
+        "jamming": 2,
+        "object_drop": 1,
+        "pose_tilt_error": 2,
+        "timeout": 5
+      }
+    },
+    {
+      "episode": 24,
+      "env_steps": 4926,
+      "success_rate": 0.72,
+      "fail_counts": {
+        "hard_collision": 1,
+        "jamming": 3,
+        "object_drop": 0,
+        "pose_tilt_error": 1,
+        "timeout": 4
+      }
+    },
+    {
+      "episode": 36,
+      "env_steps": 6378,
+      "success_rate": 0.76,
+      "fail_counts": {
+        "hard_collision": 1,
+        "jamming": 1,
+        "object_drop": 0,
+        "pose_tilt_error": 1,
+        "timeout": 5
+      }
+    },
+    {
+      "episode": 48,
+      "env_steps": 7923,
+      "success_rate": 0.76,
+      "fail_counts": {
+        "hard_collision": 2,
+        "jamming": 3,
+        "object_drop": 1,
+        "pose_tilt_error": 4,
+        "timeout": 2
+      }
+    },
+    {
+      "episode": 60,
+      "env_steps": 9407,
+      "success_rate": 0.72,
+      "fail_counts": {
+        "hard_collision": 2,
+        "jamming": 3,
+        "object_drop": 1,
+        "pose_tilt_error": 3,
+        "timeout": 4
+      }
+    }
+  ],
+  "phase_counts": [
+    35,
+    22,
+    2,
+    1
+  ],
+  "final_gains": [
+    0.12571518123149872,
+    0.045819882303476334,
+    0.009648134885355831,
+    0.0013570910785347225
+  ],
+  "diagnostic": {
+    "cpd_alignment_accuracy": 0.624607329842932,
+    "failure_rate_per_phase": [
+      0.4,
+      0.06666666666666667,
+      0.0,
+      0.0
+    ],
+    "oracle_gain_per_phase": [
+      0.25,
+      0.125,
+      0.15,
+      0.0
+    ],
+    "autogain_hat_per_phase": [
+      0.004242784343659878,
+      0.01827287698785464,
+      0.006056553063293298,
+      0.014619629830121994
+    ],
+    "spearman_autogain_vs_oracle": -0.7999999999999999,
+    "spearman_failrate_vs_oracle": 0.632455532033676,
+    "final_cpd_gains": [
+      0.12571518123149872,
+      0.045819882303476334,
+      0.009648134885355831,
+      0.0013570910785347225
+    ]
+  }
+}
